@@ -1,0 +1,7 @@
+.DS_Store
+*.bin
+*.ufw
+*.log
+*.dmg
+*.app
+build/
