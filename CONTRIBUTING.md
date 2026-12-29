@@ -19,8 +19,8 @@ Keep serial numbers, personal paths, raw logs, memory dumps, firmware, private b
 3. On an Apple silicon Mac with macOS 14 or later and Xcode Command Line Tools, run the following from the repository root.
 
    ```sh
-   ./test.sh
-   ./build.sh build
+   bash test.sh
+   bash build.sh build
    ```
 
    The default tests use a simulator and skip cases that require external firmware or a private backup. The default build omits firmware and locks dongle writes. No hardware flashing is required to contribute.
@@ -47,8 +47,8 @@ Submit only work you have the right to share under the [MIT License](LICENSE). T
 3. На Mac с Apple Silicon, macOS 14 или новее и Xcode Command Line Tools выполните из корня репозитория следующие команды.
 
    ```sh
-   ./test.sh
-   ./build.sh build
+   bash test.sh
+   bash build.sh build
    ```
 
    По умолчанию тесты работают на имитаторе и пропускают сценарии, требующие внешних прошивок или личной резервной копии. Обычная сборка не содержит прошивок, запись в донгл заблокирована. Прошивать устройство для участия в проекте не требуется.

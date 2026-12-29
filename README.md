@@ -95,9 +95,9 @@ These files and the pictures of the controllers belong to their authors and are 
 Xcode Command Line Tools are enough.
 
 ```sh
-./test.sh
-./build.sh build               # without firmware, dongle locked
-./build.sh build FIRMWARE_DIR  # with the files from firmware.sha256
+bash test.sh
+bash build.sh build               # without firmware, dongle locked
+bash build.sh build FIRMWARE_DIR  # with the files from firmware.sha256
 ```
 
 The tests use a simulated controller and dongle and never open a USB device.

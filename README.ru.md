@@ -95,9 +95,9 @@ GameSir Nexus выбирает картинку по USB-номеру. Он ле
 Хватит Xcode Command Line Tools.
 
 ```sh
-./test.sh
-./build.sh build               # без прошивок, запись донгла закрыта
-./build.sh build FIRMWARE_DIR  # с файлами из firmware.sha256
+bash test.sh
+bash build.sh build               # без прошивок, запись донгла закрыта
+bash build.sh build FIRMWARE_DIR  # с файлами из firmware.sha256
 ```
 
 Тесты работают с имитатором и не открывают USB-устройства.
