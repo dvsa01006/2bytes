@@ -1,3 +1,14 @@
+> [!WARNING]
+> **Do not change a standard G7 Pro dongle with 0.5.5 unless it runs firmware 1.5.2.**
+>
+> This applies to any other original 1.x version, for example 1.4.6, 1.4.7, 1.5.3, 1.5.5 or 1.5.7. The app may erase the original firmware, and it has no file to bring it back. **Factory** installs 1.5.2; it does not restore the version your dongle came with.
+>
+> To see the version, turn the controller off, plug the dongle into the Mac and tick any Xbox. The dongle step shows it, for example "Dongle 1.5.3". Do not click **Set Up the Dongle**.
+>
+> Some newer dongles also have a different chip key. The dongle firmware in this app is not made for them.
+>
+> The iOS mode changes only the controller, so this warning does not apply to it. A fix is being reviewed. See [issue #1](https://github.com/dvsa01006/2bytes/issues/1).
+
 # 2bytes
 
 **English** · [Русский](README.ru.md)
